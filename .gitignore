@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# Data and models
+data/
+models/
+outputs/
+*.h5
+*.pt
+*yolov8*/
+*.zip
+*.tar.gz
